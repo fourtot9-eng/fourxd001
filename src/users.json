@@ -1,0 +1,17 @@
+[
+  {
+    "username": "admin",
+    "password": "password123",
+    "displayName": "ผู้ดูแลระบบ"
+  },
+  {
+    "username": "guest",
+    "password": "guest1234",
+    "displayName": "ผู้เยี่ยมชม"
+  },
+  {
+    "username": "four",
+    "password": "123123four",
+    "displayName": "four"
+  }
+]
